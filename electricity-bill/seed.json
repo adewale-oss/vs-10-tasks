@@ -1,0 +1,74 @@
+[
+ {
+  "model": "billing.meter",
+  "pk": 1,
+  "fields": {
+   "customer": "Agege Bakery",
+   "kwh": "420",
+   "discount_pct": "0"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 2,
+  "fields": {
+   "customer": "Bisi Hair Salon",
+   "kwh": "135",
+   "discount_pct": "5"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 3,
+  "fields": {
+   "customer": "Chika Ventures",
+   "kwh": "48",
+   "discount_pct": "0"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 4,
+  "fields": {
+   "customer": "Dele Printing",
+   "kwh": "260",
+   "discount_pct": "10"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 5,
+  "fields": {
+   "customer": "Eko Cold Room",
+   "kwh": "880",
+   "discount_pct": "0"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 6,
+  "fields": {
+   "customer": "Femi Tailoring",
+   "kwh": "95",
+   "discount_pct": "0"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 7,
+  "fields": {
+   "customer": "Grace Pharmacy",
+   "kwh": "210",
+   "discount_pct": "5"
+  }
+ },
+ {
+  "model": "billing.meter",
+  "pk": 8,
+  "fields": {
+   "customer": "Hope Clinic",
+   "kwh": "610",
+   "discount_pct": "15"
+  }
+ }
+]

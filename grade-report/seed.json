@@ -1,0 +1,418 @@
+[
+ {
+  "model": "school.student",
+  "pk": 1,
+  "fields": {
+   "name": "Amaka Obi"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 1,
+  "fields": {
+   "student": 1,
+   "subject": "Biology",
+   "score": 63
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 2,
+  "fields": {
+   "student": 1,
+   "subject": "Chemistry",
+   "score": 90
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 3,
+  "fields": {
+   "student": 1,
+   "subject": "English",
+   "score": 70
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 4,
+  "fields": {
+   "student": 1,
+   "subject": "Mathematics",
+   "score": null
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 5,
+  "fields": {
+   "student": 1,
+   "subject": "Physics",
+   "score": 89
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 2,
+  "fields": {
+   "name": "Babajide Ola"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 6,
+  "fields": {
+   "student": 2,
+   "subject": "Biology",
+   "score": 94
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 7,
+  "fields": {
+   "student": 2,
+   "subject": "Chemistry",
+   "score": 84
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 8,
+  "fields": {
+   "student": 2,
+   "subject": "English",
+   "score": null
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 9,
+  "fields": {
+   "student": 2,
+   "subject": "Mathematics",
+   "score": 64
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 10,
+  "fields": {
+   "student": 2,
+   "subject": "Physics",
+   "score": 63
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 3,
+  "fields": {
+   "name": "Chioma Uche"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 11,
+  "fields": {
+   "student": 3,
+   "subject": "Biology",
+   "score": 67
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 12,
+  "fields": {
+   "student": 3,
+   "subject": "Chemistry",
+   "score": null
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 13,
+  "fields": {
+   "student": 3,
+   "subject": "English",
+   "score": 89
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 14,
+  "fields": {
+   "student": 3,
+   "subject": "Mathematics",
+   "score": 72
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 15,
+  "fields": {
+   "student": 3,
+   "subject": "Physics",
+   "score": 47
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 4,
+  "fields": {
+   "name": "Dayo Akin"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 16,
+  "fields": {
+   "student": 4,
+   "subject": "Biology",
+   "score": null
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 17,
+  "fields": {
+   "student": 4,
+   "subject": "Chemistry",
+   "score": 46
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 18,
+  "fields": {
+   "student": 4,
+   "subject": "English",
+   "score": 86
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 19,
+  "fields": {
+   "student": 4,
+   "subject": "Mathematics",
+   "score": 67
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 20,
+  "fields": {
+   "student": 4,
+   "subject": "Physics",
+   "score": 65
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 5,
+  "fields": {
+   "name": "Emeka Ike"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 21,
+  "fields": {
+   "student": 5,
+   "subject": "Biology",
+   "score": 75
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 22,
+  "fields": {
+   "student": 5,
+   "subject": "Chemistry",
+   "score": 74
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 23,
+  "fields": {
+   "student": 5,
+   "subject": "English",
+   "score": 85
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 24,
+  "fields": {
+   "student": 5,
+   "subject": "Mathematics",
+   "score": 46
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 25,
+  "fields": {
+   "student": 5,
+   "subject": "Physics",
+   "score": 41
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 6,
+  "fields": {
+   "name": "Funke Ade"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 26,
+  "fields": {
+   "student": 6,
+   "subject": "Biology",
+   "score": 63
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 27,
+  "fields": {
+   "student": 6,
+   "subject": "Chemistry",
+   "score": 54
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 28,
+  "fields": {
+   "student": 6,
+   "subject": "English",
+   "score": 44
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 29,
+  "fields": {
+   "student": 6,
+   "subject": "Mathematics",
+   "score": 40
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 30,
+  "fields": {
+   "student": 6,
+   "subject": "Physics",
+   "score": 69
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 7,
+  "fields": {
+   "name": "Ibrahim Yusuf"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 31,
+  "fields": {
+   "student": 7,
+   "subject": "Biology",
+   "score": 86
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 32,
+  "fields": {
+   "student": 7,
+   "subject": "Chemistry",
+   "score": 91
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 33,
+  "fields": {
+   "student": 7,
+   "subject": "English",
+   "score": 79
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 34,
+  "fields": {
+   "student": 7,
+   "subject": "Mathematics",
+   "score": 75
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 35,
+  "fields": {
+   "student": 7,
+   "subject": "Physics",
+   "score": null
+  }
+ },
+ {
+  "model": "school.student",
+  "pk": 8,
+  "fields": {
+   "name": "Joy Etim"
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 36,
+  "fields": {
+   "student": 8,
+   "subject": "Biology",
+   "score": 37
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 37,
+  "fields": {
+   "student": 8,
+   "subject": "Chemistry",
+   "score": 73
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 38,
+  "fields": {
+   "student": 8,
+   "subject": "English",
+   "score": 60
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 39,
+  "fields": {
+   "student": 8,
+   "subject": "Mathematics",
+   "score": null
+  }
+ },
+ {
+  "model": "school.score",
+  "pk": 40,
+  "fields": {
+   "student": 8,
+   "subject": "Physics",
+   "score": 63
+  }
+ }
+]

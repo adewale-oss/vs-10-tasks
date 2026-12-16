@@ -1,0 +1,82 @@
+[
+ {
+  "model": "payroll.employee",
+  "pk": 1,
+  "fields": {
+   "name": "Adaeze Okafor",
+   "basic": "185000.55",
+   "housing": "55000",
+   "transport": "25000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 2,
+  "fields": {
+   "name": "Bola Adeyemi",
+   "basic": "142500.35",
+   "housing": "40000",
+   "transport": "20000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 3,
+  "fields": {
+   "name": "Chidi Nwosu",
+   "basic": "210000.95",
+   "housing": "60000",
+   "transport": "30000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 4,
+  "fields": {
+   "name": "Damilola Bello",
+   "basic": "98000.45",
+   "housing": "25000",
+   "transport": "15000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 5,
+  "fields": {
+   "name": "Efe Omoregie",
+   "basic": "156750.65",
+   "housing": "45000",
+   "transport": "20000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 6,
+  "fields": {
+   "name": "Fatima Sani",
+   "basic": "132000.15",
+   "housing": "35000",
+   "transport": "18000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 7,
+  "fields": {
+   "name": "Gbenga Afolabi",
+   "basic": "175250.85",
+   "housing": "50000",
+   "transport": "25000"
+  }
+ },
+ {
+  "model": "payroll.employee",
+  "pk": 8,
+  "fields": {
+   "name": "Halima Musa",
+   "basic": "120500.75",
+   "housing": "30000",
+   "transport": "15000"
+  }
+ }
+]

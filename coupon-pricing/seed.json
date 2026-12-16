@@ -1,0 +1,110 @@
+[
+ {
+  "model": "shop.coupon",
+  "pk": 1,
+  "fields": {
+   "code": "WELCOME10",
+   "percent": "10",
+   "expires": "2027-01-31"
+  }
+ },
+ {
+  "model": "shop.coupon",
+  "pk": 2,
+  "fields": {
+   "code": "XMAS20",
+   "percent": "20",
+   "expires": "2026-12-31"
+  }
+ },
+ {
+  "model": "shop.coupon",
+  "pk": 3,
+  "fields": {
+   "code": "BLACKFRI30",
+   "percent": "30",
+   "expires": "2026-11-30"
+  }
+ },
+ {
+  "model": "shop.coupon",
+  "pk": 4,
+  "fields": {
+   "code": "STAFF15",
+   "percent": "15",
+   "expires": "2027-06-30"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 1,
+  "fields": {
+   "reference": "ORD-201",
+   "subtotal": "12500",
+   "coupon_code": "WELCOME10"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 2,
+  "fields": {
+   "reference": "ORD-202",
+   "subtotal": "48000",
+   "coupon_code": "XMAS20"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 3,
+  "fields": {
+   "reference": "ORD-203",
+   "subtotal": "7600",
+   "coupon_code": ""
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 4,
+  "fields": {
+   "reference": "ORD-204",
+   "subtotal": "23000",
+   "coupon_code": "BLACKFRI30"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 5,
+  "fields": {
+   "reference": "ORD-205",
+   "subtotal": "15400",
+   "coupon_code": "STAFF15"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 6,
+  "fields": {
+   "reference": "ORD-206",
+   "subtotal": "9900",
+   "coupon_code": "XMAS20"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 7,
+  "fields": {
+   "reference": "ORD-207",
+   "subtotal": "31250",
+   "coupon_code": "BLACKFRI30"
+  }
+ },
+ {
+  "model": "shop.order",
+  "pk": 8,
+  "fields": {
+   "reference": "ORD-208",
+   "subtotal": "5600",
+   "coupon_code": ""
+  }
+ }
+]
