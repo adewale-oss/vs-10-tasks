@@ -1,0 +1,74 @@
+[
+ {
+  "model": "delivery.shipment",
+  "pk": 1,
+  "fields": {
+   "reference": "SHP-1001",
+   "ordered_at": "2026-12-14T08:15:00",
+   "transit_days": 2
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 2,
+  "fields": {
+   "reference": "SHP-1002",
+   "ordered_at": "2026-12-14T15:20:00",
+   "transit_days": 1
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 3,
+  "fields": {
+   "reference": "SHP-1003",
+   "ordered_at": "2026-12-16T11:00:00",
+   "transit_days": 3
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 4,
+  "fields": {
+   "reference": "SHP-1004",
+   "ordered_at": "2026-12-17T15:45:00",
+   "transit_days": 2
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 5,
+  "fields": {
+   "reference": "SHP-1005",
+   "ordered_at": "2026-12-18T10:05:00",
+   "transit_days": 2
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 6,
+  "fields": {
+   "reference": "SHP-1006",
+   "ordered_at": "2026-12-18T15:10:00",
+   "transit_days": 1
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 7,
+  "fields": {
+   "reference": "SHP-1007",
+   "ordered_at": "2026-12-18T17:30:00",
+   "transit_days": 4
+  }
+ },
+ {
+  "model": "delivery.shipment",
+  "pk": 8,
+  "fields": {
+   "reference": "SHP-1008",
+   "ordered_at": "2026-12-21T13:40:00",
+   "transit_days": 3
+  }
+ }
+]

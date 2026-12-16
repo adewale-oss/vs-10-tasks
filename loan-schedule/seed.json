@@ -1,0 +1,52 @@
+[
+ {
+  "model": "loans.loan",
+  "pk": 1,
+  "fields": {
+   "borrower": "Kemi Adebayo",
+   "principal": "500000",
+   "annual_rate": "24",
+   "months": 12
+  }
+ },
+ {
+  "model": "loans.loan",
+  "pk": 2,
+  "fields": {
+   "borrower": "Musa Ibrahim",
+   "principal": "1200000",
+   "annual_rate": "18",
+   "months": 24
+  }
+ },
+ {
+  "model": "loans.loan",
+  "pk": 3,
+  "fields": {
+   "borrower": "Ngozi Eze",
+   "principal": "350000",
+   "annual_rate": "30",
+   "months": 6
+  }
+ },
+ {
+  "model": "loans.loan",
+  "pk": 4,
+  "fields": {
+   "borrower": "Tunde Bakare",
+   "principal": "800000",
+   "annual_rate": "21",
+   "months": 18
+  }
+ },
+ {
+  "model": "loans.loan",
+  "pk": 5,
+  "fields": {
+   "borrower": "Yemi Ogun",
+   "principal": "250000",
+   "annual_rate": "27",
+   "months": 9
+  }
+ }
+]

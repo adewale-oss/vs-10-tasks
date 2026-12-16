@@ -1,0 +1,3 @@
+Invoke-RestMethod "http://127.0.0.1:8000/fare/?km=12&minutes=25&surge=1.5"
+Invoke-RestMethod "http://127.0.0.1:8000/fare/?km=1&minutes=3"
+Invoke-RestMethod "http://127.0.0.1:8000/fare/?km=10&minutes=20"
